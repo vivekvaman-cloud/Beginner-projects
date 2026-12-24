@@ -7,7 +7,9 @@ while True:
         a=int(input("Guess the number between 1 to 10: "))
         if(a==b):
             print("congratulations you guesses it correct\n","Your Number = ",a)
+            print("Random Number = ",b)
         else:
-            print("OOPs you failed. Wanna try again\n","The Random number = ",b)
+            print("OOPs you failed. Wanna try again\n","Your Number = ",a)
+            print("Random Number = ",b)
     else:
         break
